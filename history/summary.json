@@ -30,17 +30,17 @@
     "url": "https://cyberlife.blog",
     "icon": "https://icons.duckduckgo.com/ip3/cyberlife.blog.ico",
     "slug": "blog-cyberlife",
-    "status": "down",
+    "status": "up",
     "uptime": "83.40%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.73%",
+    "uptimeDay": "96.61%",
+    "uptimeWeek": "99.52%",
+    "uptimeMonth": "98.62%",
     "uptimeYear": "89.57%",
-    "time": 214,
-    "timeDay": 189,
-    "timeWeek": 186,
-    "timeMonth": 157,
-    "timeYear": 214,
+    "time": 213,
+    "timeDay": 128,
+    "timeWeek": 171,
+    "timeMonth": 154,
+    "timeYear": 213,
     "dailyMinutesDown": {
       "2026-01-15": 1259,
       "2026-01-14": 1440,
@@ -110,7 +110,7 @@
       "2026-08-31": 358,
       "2026-10-17": 175,
       "2026-11-18": 556,
-      "2026-12-18": 1
+      "2026-12-18": 49
     }
   },
   {
@@ -204,7 +204,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-18": 119,
+      "2026-12-18": 168,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
