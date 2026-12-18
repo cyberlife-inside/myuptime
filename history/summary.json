@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
     "time": 965,
-    "timeDay": 331,
-    "timeWeek": 1551,
-    "timeMonth": 4824,
-    "timeYear": 1175,
+    "timeDay": 283,
+    "timeWeek": 1386,
+    "timeMonth": 4676,
+    "timeYear": 1172,
     "dailyMinutesDown": {
       "2026-03-05": 16,
       "2026-04-20": 19,
@@ -30,12 +30,12 @@
     "url": "https://cyberlife.blog",
     "icon": "https://icons.duckduckgo.com/ip3/cyberlife.blog.ico",
     "slug": "blog-cyberlife",
-    "status": "up",
+    "status": "down",
     "uptime": "83.40%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.73%",
-    "uptimeYear": "89.54%",
+    "uptimeYear": "89.57%",
     "time": 214,
     "timeDay": 189,
     "timeWeek": 186,
@@ -70,7 +70,6 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
       "2026-01-21": 16,
       "2026-02-04": 31,
       "2026-02-09": 24,
@@ -110,7 +109,8 @@
       "2026-08-28": 149,
       "2026-08-31": 358,
       "2026-10-17": 175,
-      "2026-11-18": 556
+      "2026-11-18": 556,
+      "2026-12-18": 1
     }
   },
   {
@@ -118,17 +118,17 @@
     "url": "https://neural-reader.com",
     "icon": "https://icons.duckduckgo.com/ip3/neural-reader.com.ico",
     "slug": "neural-reader-saas",
-    "status": "down",
+    "status": "up",
     "uptime": "99.52%",
-    "uptimeDay": "73.80%",
-    "uptimeWeek": "73.09%",
-    "uptimeMonth": "92.84%",
-    "uptimeYear": "97.62%",
-    "time": 513,
-    "timeDay": 188,
-    "timeWeek": 365,
-    "timeMonth": 391,
-    "timeYear": 530,
+    "uptimeDay": "65.39%",
+    "uptimeWeek": "71.88%",
+    "uptimeMonth": "92.56%",
+    "uptimeYear": "97.60%",
+    "time": 514,
+    "timeDay": 491,
+    "timeWeek": 446,
+    "timeMonth": 412,
+    "timeYear": 531,
     "dailyMinutesDown": {
       "2026-07-25": 59,
       "2026-07-26": 181,
@@ -183,7 +183,8 @@
       "2026-12-13": 595,
       "2026-12-15": 989,
       "2026-12-14": 454,
-      "2026-12-17": 378
+      "2026-12-17": 380,
+      "2026-12-18": 119
     }
   },
   {
@@ -203,7 +204,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 1438,
+      "2026-12-18": 119,
+      "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -566,8 +568,7 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
-      "2025-12-18": 1440
+      "2025-12-19": 1440
     }
   }
 ]
