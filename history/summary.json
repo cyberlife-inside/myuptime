@@ -13,7 +13,7 @@
     "time": 963,
     "timeDay": 332,
     "timeWeek": 230,
-    "timeMonth": 3795,
+    "timeMonth": 3613,
     "timeYear": 1171,
     "dailyMinutesDown": {
       "2026-03-05": 16,
@@ -35,11 +35,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.52%",
     "uptimeMonth": "99.89%",
-    "uptimeYear": "91.22%",
+    "uptimeYear": "91.26%",
     "time": 212,
     "timeDay": 149,
     "timeWeek": 109,
-    "timeMonth": 146,
+    "timeMonth": 147,
     "timeYear": 212,
     "dailyMinutesDown": {
       "2026-01-15": 1259,
@@ -112,19 +112,18 @@
     "url": "https://neural-reader.com",
     "icon": "https://icons.duckduckgo.com/ip3/neural-reader.com.ico",
     "slug": "neural-reader-saas",
-    "status": "up",
-    "uptime": "99.46%",
-    "uptimeDay": "91.44%",
+    "status": "down",
+    "uptime": "99.47%",
+    "uptimeDay": "91.41%",
     "uptimeWeek": "77.91%",
-    "uptimeMonth": "89.59%",
-    "uptimeYear": "97.32%",
+    "uptimeMonth": "89.58%",
+    "uptimeYear": "97.34%",
     "time": 504,
     "timeDay": 1068,
     "timeWeek": 459,
-    "timeMonth": 421,
+    "timeMonth": 422,
     "timeYear": 531,
     "dailyMinutesDown": {
-      "2026-07-27": 89,
       "2026-07-28": 50,
       "2026-07-29": 162,
       "2026-07-30": 279,
@@ -179,7 +178,7 @@
       "2026-12-18": 508,
       "2026-12-19": 602,
       "2026-12-20": 614,
-      "2026-12-24": 123
+      "2026-12-24": 124
     }
   },
   {
@@ -199,7 +198,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 233,
+      "2026-12-24": 416,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
