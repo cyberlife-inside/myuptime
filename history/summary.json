@@ -14,7 +14,7 @@
     "timeDay": 157,
     "timeWeek": 205,
     "timeMonth": 2683,
-    "timeYear": 1170,
+    "timeYear": 1173,
     "dailyMinutesDown": {
       "2026-03-05": 16,
       "2026-04-20": 19,
@@ -30,17 +30,17 @@
     "url": "https://cyberlife.blog",
     "icon": "https://icons.duckduckgo.com/ip3/cyberlife.blog.ico",
     "slug": "blog-cyberlife",
-    "status": "down",
-    "uptime": "83.49%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.89%",
+    "status": "up",
+    "uptime": "83.48%",
+    "uptimeDay": "84.86%",
+    "uptimeWeek": "97.84%",
+    "uptimeMonth": "99.39%",
     "uptimeYear": "92.23%",
-    "time": 212,
-    "timeDay": 206,
-    "timeWeek": 177,
-    "timeMonth": 159,
-    "timeYear": 212,
+    "time": 213,
+    "timeDay": 292,
+    "timeWeek": 202,
+    "timeMonth": 166,
+    "timeYear": 213,
     "dailyMinutesDown": {
       "2026-01-15": 1259,
       "2026-01-14": 1440,
@@ -60,7 +60,6 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
       "2026-01-21": 16,
       "2026-02-04": 31,
       "2026-02-09": 24,
@@ -102,7 +101,8 @@
       "2026-10-17": 175,
       "2026-11-18": 556,
       "2026-12-18": 49,
-      "2026-12-27": 0
+      "2026-12-28": 4,
+      "2026-12-27": 214
     }
   },
   {
@@ -112,12 +112,12 @@
     "slug": "neural-reader-saas",
     "status": "up",
     "uptime": "99.45%",
-    "uptimeDay": "89.17%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "92.39%",
     "uptimeMonth": "88.11%",
     "uptimeYear": "97.23%",
     "time": 506,
-    "timeDay": 276,
+    "timeDay": 268,
     "timeWeek": 404,
     "timeMonth": 407,
     "timeYear": 531,
@@ -196,7 +196,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 1227,
+      "2026-12-28": 5,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -559,8 +560,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   }
 ]
