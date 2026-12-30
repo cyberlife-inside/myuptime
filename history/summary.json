@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
     "time": 961,
-    "timeDay": 189,
-    "timeWeek": 191,
-    "timeMonth": 2126,
-    "timeYear": 1169,
+    "timeDay": 157,
+    "timeWeek": 171,
+    "timeMonth": 2062,
+    "timeYear": 1168,
     "dailyMinutesDown": {
       "2026-03-05": 16,
       "2026-04-20": 19,
@@ -35,11 +35,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.84%",
     "uptimeMonth": "99.39%",
-    "uptimeYear": "92.56%",
+    "uptimeYear": "92.82%",
     "time": 213,
-    "timeDay": 353,
-    "timeWeek": 256,
-    "timeMonth": 172,
+    "timeDay": 221,
+    "timeWeek": 255,
+    "timeMonth": 169,
     "timeYear": 213,
     "dailyMinutesDown": {
       "2026-01-15": 1259,
@@ -58,7 +58,6 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
       "2026-01-21": 16,
       "2026-02-04": 31,
       "2026-02-09": 24,
@@ -109,19 +108,18 @@
     "url": "https://neural-reader.com",
     "icon": "https://icons.duckduckgo.com/ip3/neural-reader.com.ico",
     "slug": "neural-reader-saas",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "92.39%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "92.38%",
     "uptimeMonth": "88.11%",
-    "uptimeYear": "97.23%",
+    "uptimeYear": "97.26%",
     "time": 506,
     "timeDay": 309,
-    "timeWeek": 434,
+    "timeWeek": 441,
     "timeMonth": 401,
     "timeYear": 531,
     "dailyMinutesDown": {
-      "2026-07-29": 162,
       "2026-07-30": 279,
       "2026-07-31": 4,
       "2026-08-01": 251,
@@ -175,7 +173,8 @@
       "2026-12-19": 602,
       "2026-12-20": 614,
       "2026-12-24": 575,
-      "2026-12-26": 192
+      "2026-12-26": 192,
+      "2026-12-30": 1
     }
   },
   {
@@ -184,7 +183,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ctrpro.co.ico",
     "slug": "ctr-pro",
     "status": "down",
-    "uptime": "44.32%",
+    "uptime": "44.30%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -195,7 +194,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 305,
+      "2026-12-30": 203,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -558,8 +558,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   }
 ]
